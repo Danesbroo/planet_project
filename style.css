@@ -1,0 +1,167 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(3, 3, 41);
+    display: flex;
+}
+.container{
+    margin:  100px auto;
+}
+.first{
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    border: 1px solid rgb(86, 83, 130);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    animation: rotatingdiv 30s linear 0s infinite;
+}
+@keyframes rotatingdiv {
+    0%{
+        transform: rotate(0deg);
+    }
+    25%{
+        transform: rotate(90deg);
+    }
+    50%{
+        transform: rotate(180deg);
+    }
+    75%{
+        transform: rotate(270deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.second{
+    height: 330px;
+    width: 330px;
+    border-radius: 50%;
+    border: 1px solid rgb(86, 83, 130);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    animation: rotatingdiv 25s linear 0s infinite;
+
+}
+.third{
+    height: 260px;
+    width: 260px;
+    border-radius: 50%;
+    border: 1px solid rgb(86, 83, 130);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    animation: rotatingdiv 15s linear 0s infinite;
+
+}
+.thirdinn{
+    width: 30px;
+    height: 30px;
+    top: -16px;
+    position: absolute;
+    border-radius: 50%;
+    animation: rotatingdiv 4s linear 0s infinite;
+}
+.thirdinn::after{
+    content: "";
+    height: 5px;
+    width: 5px;
+    border-radius: 50%;
+    background-color: rgb(239, 239, 29);
+    position: absolute;
+    top: 2.5px;
+}
+.thirdinn::before{
+    content: "";
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color: aqua;
+    position: absolute;
+    top: 32%;
+    left: 35%;
+}
+.forth{
+    height: 190px;
+    width: 190px;
+    border-radius: 50%;
+    border: 1px solid rgb(86, 83, 130);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    animation: rotatingdiv 10s linear 0s infinite;
+
+}
+.fifth{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    border: 1px solid rgb(86, 83, 130);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    animation: rotatingdiv 8s linear 0s infinite;
+
+}
+.sixth{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;background-color: rgb(239, 182, 40);
+    box-shadow: 0px 0px 50px 3px rgb(184, 218, 32);
+}
+.first::after{
+    content: "";
+    display: block;
+    width: 13px;
+    height: 13px;
+    top: -7px;
+    position: absolute;
+    background-color: rgb(115, 46, 219);
+    border-radius: 50%;
+    box-shadow: ;
+}
+.second::after{
+    content: "";
+    display: block;
+    width: 18px;
+    height: 18px;
+    top: -9px;
+    position: absolute;
+    background-color: rgb(121, 234, 176);
+    border-radius: 50%;
+    box-shadow: ;
+}
+.forth::after{
+    content: "";
+    display: block;
+    width: 12px;
+    height: 12px;
+    top: -6px;
+    position: absolute;
+    background-color: rgb(242, 18, 205);
+    border-radius: 50%;
+    box-shadow: ;
+}
+.fifth::after{
+    content: "";
+    display: block;
+    width: 10px;
+    height: 10px;
+    top: -5px;
+    position: absolute;
+    background-color: rgb(109, 127, 10);
+    border-radius: 50%;
+    box-shadow: ;
+}
